@@ -41,7 +41,7 @@ echo "🔥 DONE! CLEAN CONFIG + FAST DNS"
 ```
 GANTI BIZNET REPO
 ```bash
-bash <(curl -sSL https://raw.githubusercontent.com/arivpnstores/costum/main/repo-biznet.sh)
+bash <(curl -sSL https://raw.githubusercontent.com/arivpnstores/costum/main/biznet-repo.sh)
 ```
 LOCKING DNS + IPV4 ONLY
 ```bash
