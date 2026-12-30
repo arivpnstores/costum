@@ -39,6 +39,10 @@ sysctl -p > /dev/null 2>&1
 
 echo "🔥 DONE! CLEAN CONFIG + FAST DNS"
 ```
+GANTI BIZNET REPO
+```bash
+bash <(curl -sSL https://raw.githubusercontent.com/arivpnstores/costum/main/repo-biznet.sh)
+```
 LOCKING DNS + IPV4 ONLY
 ```bash
 bash <(curl -sSL https://raw.githubusercontent.com/arivpnstores/costum/main/set-ipv4-dns.sh)
